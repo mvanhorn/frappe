@@ -84,6 +84,8 @@ frappe.breadcrumbs = {
 			} else if (breadcrumbs.doctype && view == "dashboard-view") {
 				this.set_list_breadcrumb(breadcrumbs);
 				this.set_dashboard_breadcrumb(breadcrumbs);
+			} else if (breadcrumbs.doctype && view === "tree") {
+				this.set_list_breadcrumb(breadcrumbs);
 			} else if (view == "query-report") {
 				breadcrumbs.label = frappe.query_report.page_title;
 				this.append_breadcrumb_element("", breadcrumbs.label);
